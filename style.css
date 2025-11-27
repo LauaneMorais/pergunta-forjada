@@ -1,0 +1,22 @@
+body {
+    background-color: rgb(204, 224, 241);
+    color: rgb(2, 2, 61);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 15%;
+    text-align: center;
+}
+
+.botao {
+    font-size: 20px;    
+    padding: 15px 30px;  
+    cursor: pointer;     
+    border: none;        
+    border-radius: 10px; 
+    margin: 10px;
+}
+
+#botao-fugitivo {
+    background-color: red;
+    color: white;
+    position: absolute;
+}
